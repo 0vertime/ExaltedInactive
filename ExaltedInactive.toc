@@ -1,0 +1,8 @@
+## Interface: 20505
+## Title: ExaltedInactive
+## Notes: Automatically moves Exalted reputations to the Inactive tab.
+## Author: You
+## Version: 1.0.0
+## SavedVariables: ExaltedInactiveDB
+
+ExaltedInactive.lua
