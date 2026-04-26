@@ -152,7 +152,7 @@ local function HookReputationFrame()
             C_Timer.After(0.2, function()
                 local n = MoveExaltedToInactive()
                 if n > 0 then
-                    chat(("Auto-moved %d exalted faction(s) to Inactive."):format(n))
+                    vprint(("Auto-moved %d exalted faction(s) to Inactive."):format(n))
                 end
             end)
         end
